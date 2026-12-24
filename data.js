@@ -1,14 +1,14 @@
 // Auto-generated market seed. Regenerate with: python tools/refresh_seed.py
 // price = last daily close (crypto = Hyperliquid mark); dailyMove = ATR(14) in price units; annVol = annualized realized vol (%).
 window.SIZE_SEED = {
-  asof: "23 Dec 2026",
+  asof: "24 Dec 2026",
   source: "Yahoo Finance daily candles + Hyperliquid marks",
   market: {
-    XAUUSD: { price: 3624.7, dailyMove: 94.61, annVol: 24.29 },
-    BTC: { price: 47021.0, dailyMove: 2400.09, annVol: 42.0 },
-    ETH: { price: 1513.7, dailyMove: 84.4, annVol: 48.47 },
-    SPX: { price: 7318.07, dailyMove: 122.01, annVol: 17.4 },
-    NAS: { price: 27528.0, dailyMove: 640.67, annVol: 27.33 },
-    EURUSD: { price: 1.0694, dailyMove: 0.0068, annVol: 5.0189 }
+    XAUUSD: { price: 3639.8, dailyMove: 87.39, annVol: 24.25 },
+    BTC: { price: 47199.0, dailyMove: 2309.6, annVol: 42.32 },
+    ETH: { price: 1534.24, dailyMove: 81.8, annVol: 48.54 },
+    SPX: { price: 7378.44, dailyMove: 122.17, annVol: 17.44 },
+    NAS: { price: 27865.0, dailyMove: 639.19, annVol: 27.39 },
+    EURUSD: { price: 1.0689, dailyMove: 0.0068, annVol: 4.993 }
   }
 };
